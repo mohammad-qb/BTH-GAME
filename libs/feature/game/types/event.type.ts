@@ -1,0 +1,8 @@
+export enum GameEventType {
+  START_GAME = "START_GAME",
+  BET_HIGHER = "BET_HIGHER",
+  BET_LOWER = "BET_LOWER",
+  NEXT_ROUND = "NEXT_ROUND",
+  SHUFFLE = "SHUFFLE",
+  EXIT = "EXIT",
+}
